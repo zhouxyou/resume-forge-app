@@ -39,7 +39,7 @@ export default function UpgradeModal({ open, onClose }) {
   const proTemplates = templates.filter((t) => t.isPro);
   const isZh = i18n.language === 'zh';
   const lemonSqueezyUrl = import.meta.env.VITE_LEMONSQUEEZY_URL || 'https://your-store.lemonsqueezy.com/checkout';
-  const aifadianUrl = import.meta.env.VITE_AFDIANAN_URL || 'https://afdian.com/a/zhouAl';
+  const aifadianUrl = import.meta.env.VITE_AFDIANAN_URL || 'https://afdian.net/a/zhouAl';
 
   // Check URL for Aifadian order callback
   useEffect(() => {
@@ -214,7 +214,7 @@ export default function UpgradeModal({ open, onClose }) {
             }}
           >
             <Typography variant="h5" sx={{ fontWeight: 700, color: '#1a365d' }}>
-              {isZh ? '¥69' : '$9.99'}
+              {isZh ? '¥9.9' : '$1.39'}
             </Typography>
             <Typography variant="caption" color="text.secondary">
               {t('priceNote')}
@@ -282,7 +282,7 @@ export default function UpgradeModal({ open, onClose }) {
                   },
                 }}
               >
-                {t('payWithAifadian')} (¥69 - 支付宝 / 微信)
+                {t('payWithAifadian')} (¥9.9 - 支付宝 / 微信)
               </Button>
 
               {/* Order verification */}

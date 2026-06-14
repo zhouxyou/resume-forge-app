@@ -25,6 +25,7 @@ import LockIcon from '@mui/icons-material/Lock';
 export default function LandingPage({ onStart }) {
   const { t, i18n } = useTranslation();
   const [langAnchor, setLangAnchor] = useState(null);
+  const isZh = i18n.language && i18n.language.startsWith('zh');
 
   const handleLanguageChange = (lang) => {
     i18n.changeLanguage(lang);
@@ -401,7 +402,7 @@ export default function LandingPage({ onStart }) {
               {t('landing.proPlan')}
             </h3>
             <div className="text-3xl font-bold mb-1" style={{ color: '#1a365d' }}>
-              {isZh ? '¥69' : '$9.99'}
+              {isZh ? '¥9.9' : '$1.39'}
             </div>
             <div className="text-sm text-gray-500 mb-6">
               {t('landing.proPriceNote')}
