@@ -39,7 +39,7 @@ export default function UpgradeModal({ open, onClose }) {
   const proTemplates = templates.filter((t) => t.isPro);
   const isZh = i18n.language === 'zh';
   const lemonSqueezyUrl = import.meta.env.VITE_LEMONSQUEEZY_URL || 'https://your-store.lemonsqueezy.com/checkout';
-  const aifadianUrl = import.meta.env.VITE_AFDIANAN_URL || 'https://afdian.net/a/zhouAl';
+  const aifadianUrl = import.meta.env.VITE_AFDIANAN_URL || 'https://afdian.com/a/zhouAI';
 
   // Check URL for Aifadian order callback
   useEffect(() => {
